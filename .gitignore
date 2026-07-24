@@ -1,0 +1,4 @@
+bin/
+src/*.o
+backup/*.tar.gz
+backup/cron.log

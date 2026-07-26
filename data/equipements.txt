@@ -1,0 +1,4 @@
+1;PC-Salle-A-01;192.168.1.10;00:1A:2B:3C:4D:5E;Salle A; 2026-07-2
+2;Bureau 12;192.168.1.20;00:1A:2B:3C:4D:5F;Secretariat;2026-07-24
+3;Switch-Principal; 192.168.1.1;00:1A:2B:3C:4D:60;Local technique; 2026-07-2
+4;Reseau;192.168.1.24;00:1A:2B:3C:4D:5D;Bureau;2026-06-03
